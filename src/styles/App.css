@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f0f2f5;
+  min-height: 100vh;
+  transition: background 0.3s ease;
+}
+
+body.dark {
+  background: #0f0f1a;
+}
+
+.app {
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.container {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Dark mode styles */
+.dark .task-input,
+.dark .task-item,
+.dark .summary-card,
+.dark .search-input-wrap,
+.dark .empty-list {
+  background: #1e1e2e !important;
+  border-color: #2d2d4e !important;
+  color: white !important;
+}
+
+.dark .task-title,
+.dark .summary-card h2,
+.dark .summary-label,
+.dark .task-date {
+  color: #e0e0e0 !important;
+}
+
+.dark .input-row input,
+.dark .input-row select,
+.dark .input-row-2 input,
+.dark .date-input,
+.dark .sort-select,
+.dark .edit-input {
+  background: #2d2d4e !important;
+  border-color: #3d3d6e !important;
+  color: white !important;
+}
+
+.dark .filter-btn {
+  background: #1e1e2e !important;
+  border-color: #a29bfe !important;
+  color: #a29bfe !important;
+}
+
+.dark .filter-btn.active {
+  background: #a29bfe !important;
+  color: #1e1e2e !important;
+}
+
+.dark .search-input-wrap input {
+  color: white !important;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,25 @@
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.empty-list {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #eee;
+}
+
+.empty-list p {
+  font-size: 1.2rem;
+  color: #1a1a2e;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.empty-list span {
+  font-size: 0.9rem;
+  color: #888;
+}
