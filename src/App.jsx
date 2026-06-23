@@ -5,6 +5,7 @@ import FilterBar from './components/FilterBar';
 import TaskList from './components/TaskList';
 import Summary from './components/Summary';
 import SearchBar from './components/SearchBar';
+import ProgressBar from './components/ProgressBar';
 import './styles/App.css';
 
 function App() {
@@ -111,6 +112,10 @@ function App() {
           completed={tasks.filter(t => t.completed).length}
           active={tasks.filter(t => !t.completed).length}
           high={tasks.filter(t => t.priority === 'High' && !t.completed).length}
+        />
+        <ProgressBar
+          total={tasks.length}
+          completed={tasks.filter(t => t.completed).length}
         />
         <TaskInput onAdd={addTask} />
         <SearchBar
